@@ -9,7 +9,7 @@
 
 *  Note: Do a static build so that it can be embedded into the executable, instead of having to find a .so at runtime
 
-`../dist/configure --enable-cxx --disable-shared --with-pic --prefix=$BDB_PREFIX`
+`../dist/configure --enable-cxx --disable-shared --with-pic --prefix="$(pwd)/db4"`
 
 `make`
 
