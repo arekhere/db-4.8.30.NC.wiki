@@ -1,6 +1,10 @@
 
 * Build the library and install to our prefix
 
+`sudo apt-get update`
+
+`sudo apt-get -y install build-essential`
+
 `cd`
 
 `git clone git@github.com:arekhere/db-4.8.30.NC.git`
